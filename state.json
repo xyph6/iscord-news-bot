@@ -405,7 +405,13 @@
   }
  },
  "lol-status": {
-  "active": {}
+  "active": {
+   "13911": {
+    "kind": "maintenance",
+    "title": "Kontotransfer nicht verfügbar",
+    "update": "Aufgrund von Wartungsarbeiten sind die Kontotransfers momentan nicht verfügbar."
+   }
+  }
  },
  "_repost": []
 }
