@@ -98,7 +98,12 @@
   "https://store.steampowered.com/news/app/3393110/view/675138605143818252",
   "https://store.steampowered.com/news/app/3393110/view/675138605143818254",
   "https://store.steampowered.com/news/app/3393110/view/675138605143818854",
-  "https://store.steampowered.com/news/app/3393110/view/675138605143818260"
+  "https://store.steampowered.com/news/app/3393110/view/675138605143818260",
+  "https://store.steampowered.com/news/app/3393110/view/675138605143820973",
+  "https://store.steampowered.com/news/app/3393110/view/675139239859453955",
+  "https://store.steampowered.com/news/app/3393110/view/675139239859453960",
+  "https://store.steampowered.com/news/app/3393110/view/675139239859453973",
+  "https://store.steampowered.com/news/app/3393110/view/675139239859453999"
  ],
  "lol-news": [
   "https://www.leagueoflegends.com/de-de/news/dev/tldw-s1-2026-theme-gameplay-more-dev-update",
@@ -358,7 +363,8 @@
   "https://www.youtube.com/watch?v=ti1EwTZyfN8",
   "https://www.youtube.com/watch?v=MiUAC8ukAFQ",
   "https://www.youtube.com/watch?v=wV-yv7iARzU",
-  "https://lolesports.com/de-de/news/build-with-official-league-of-legends-esports-data"
+  "https://lolesports.com/de-de/news/build-with-official-league-of-legends-esports-data",
+  "https://account.riotgames.com/#communication-preferences"
  ],
  "aion2-korea": [
   "6abc11b8d97eae18cc40e18d",
@@ -380,7 +386,8 @@
   "6af65300b0586e28ebc4aaa6",
   "6af77a507d773f10fbeb07f9",
   "6afcab38ebccad0e4b5bad5f",
-  "6b05e5b8fc9aef09c918ece8"
+  "6b05e5b8fc9aef09c918ece8",
+  "6b0f20382f6f863e479f6cef"
  ],
  "aion2-wartung": {
   "notified": [
@@ -399,19 +406,13 @@
    "https://store.steampowered.com/news/app/3393110/view/675137971401262392"
   ],
   "current": {
-   "id": "https://store.steampowered.com/news/app/3393110/view/675137971401262392",
-   "title": "[Mitteilung] Wartungsarbeiten | 24. Nov (PDT) / 25. Nov (CET) (Abgeschlossen)",
-   "end": "2026-11-24T12:53:57+00:00"
+   "id": "https://store.steampowered.com/news/app/3393110/view/675138605143820973",
+   "title": "[Mitteilung] Wartungsarbeiten | 1. Dezember PST) / 2. Dezember (CET)",
+   "end": "2026-12-02T09:00:00+00:00"
   }
  },
  "lol-status": {
-  "active": {
-   "13911": {
-    "kind": "maintenance",
-    "title": "Kontotransfer nicht verfügbar",
-    "update": "Aufgrund von Wartungsarbeiten sind die Kontotransfers momentan nicht verfügbar."
-   }
-  }
+  "active": {}
  },
  "_repost": []
 }
