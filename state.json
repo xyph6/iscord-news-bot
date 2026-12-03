@@ -403,16 +403,23 @@
    "https://store.steampowered.com/news/app/3393110/view/675136971036688783",
    "https://store.steampowered.com/news/app/3393110/view/675136971036688781",
    "https://store.steampowered.com/news/app/3393110/view/670633736808695081",
-   "https://store.steampowered.com/news/app/3393110/view/675137971401262392"
+   "https://store.steampowered.com/news/app/3393110/view/675137971401262392",
+   "https://store.steampowered.com/news/app/3393110/view/675138605143820973"
   ],
   "current": {
    "id": "https://store.steampowered.com/news/app/3393110/view/675138605143820973",
-   "title": "[Mitteilung] Wartungsarbeiten | 1. Dezember PST) / 2. Dezember (CET)",
-   "end": "2026-12-02T09:00:00+00:00"
+   "title": "[Mitteilung] Wartungsarbeiten | 1. Dez PST) / 2. Dez (CET) (Abgeschlossen)",
+   "end": "2026-12-01T11:00:15+00:00"
   }
  },
  "lol-status": {
-  "active": {}
+  "active": {
+   "13944": {
+    "kind": "maintenance",
+    "title": "Kontotransfer nicht verfügbar",
+    "update": "Aufgrund von Wartungsarbeiten sind die Kontotransfers momentan nicht verfügbar."
+   }
+  }
  },
  "_repost": []
 }
