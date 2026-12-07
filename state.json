@@ -108,7 +108,8 @@
   "https://store.steampowered.com/news/app/3393110/view/675139239859455567",
   "https://store.steampowered.com/news/app/3393110/view/675138605143818834",
   "https://store.steampowered.com/news/app/3393110/view/675139239859455569",
-  "https://store.steampowered.com/news/app/3393110/view/675139239859455571"
+  "https://store.steampowered.com/news/app/3393110/view/675139239859455571",
+  "https://store.steampowered.com/news/app/3393110/view/675139239859455573"
  ],
  "lol-news": [
   "https://www.leagueoflegends.com/de-de/news/dev/tldw-s1-2026-theme-gameplay-more-dev-update",
@@ -419,13 +420,7 @@
   }
  },
  "lol-status": {
-  "active": {
-   "13944": {
-    "kind": "maintenance",
-    "title": "Kontotransfer nicht verfügbar",
-    "update": "Aufgrund von Wartungsarbeiten sind die Kontotransfers momentan nicht verfügbar."
-   }
-  }
+  "active": {}
  },
  "_repost": []
 }
