@@ -109,7 +109,8 @@
   "https://store.steampowered.com/news/app/3393110/view/675138605143818834",
   "https://store.steampowered.com/news/app/3393110/view/675139239859455569",
   "https://store.steampowered.com/news/app/3393110/view/675139239859455571",
-  "https://store.steampowered.com/news/app/3393110/view/675139239859455573"
+  "https://store.steampowered.com/news/app/3393110/view/675139239859455573",
+  "https://store.steampowered.com/news/app/3393110/view/675139239859456247"
  ],
  "lol-news": [
   "https://www.leagueoflegends.com/de-de/news/dev/tldw-s1-2026-theme-gameplay-more-dev-update",
@@ -371,7 +372,8 @@
   "https://www.youtube.com/watch?v=wV-yv7iARzU",
   "https://lolesports.com/de-de/news/build-with-official-league-of-legends-esports-data",
   "https://account.riotgames.com/#communication-preferences",
-  "https://lolesports.com/de-de/news/2027-lec-winter-primer"
+  "https://lolesports.com/de-de/news/2027-lec-winter-primer",
+  "https://www.leagueoflegends.com/de-de/news/game-updates/league-of-legends-patch-26-24-notes"
  ],
  "aion2-korea": [
   "6abc11b8d97eae18cc40e18d",
@@ -394,7 +396,8 @@
   "6af77a507d773f10fbeb07f9",
   "6afcab38ebccad0e4b5bad5f",
   "6b05e5b8fc9aef09c918ece8",
-  "6b0f20382f6f863e479f6cef"
+  "6b0f20382f6f863e479f6cef",
+  "6b181c7e2882fec9dc91af86"
  ],
  "aion2-wartung": {
   "notified": [
@@ -414,9 +417,9 @@
    "https://store.steampowered.com/news/app/3393110/view/675138605143820973"
   ],
   "current": {
-   "id": "https://store.steampowered.com/news/app/3393110/view/675138605143820973",
-   "title": "[Mitteilung] Wartungsarbeiten | 1. Dez PST) / 2. Dez (CET) (Abgeschlossen)",
-   "end": "2026-12-01T11:00:15+00:00"
+   "id": "https://store.steampowered.com/news/app/3393110/view/675139239859456247",
+   "title": "[Mitteilung] Wartungsarbeiten | 8. Dezember (PST) / 9. Dezember (CET)",
+   "end": "2026-12-09T08:00:00+00:00"
   }
  },
  "lol-status": {
