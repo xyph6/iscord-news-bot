@@ -112,7 +112,8 @@
   "https://store.steampowered.com/news/app/3393110/view/675139239859455573",
   "https://store.steampowered.com/news/app/3393110/view/675139239859456247",
   "https://store.steampowered.com/news/app/3393110/view/675139239859455575",
-  "https://store.steampowered.com/news/app/3393110/view/670636273800577032"
+  "https://store.steampowered.com/news/app/3393110/view/670636273800577032",
+  "https://store.steampowered.com/news/app/3393110/view/675139239859457327"
  ],
  "lol-news": [
   "https://www.leagueoflegends.com/de-de/news/dev/tldw-s1-2026-theme-gameplay-more-dev-update",
@@ -416,16 +417,28 @@
    "https://store.steampowered.com/news/app/3393110/view/675136971036688781",
    "https://store.steampowered.com/news/app/3393110/view/670633736808695081",
    "https://store.steampowered.com/news/app/3393110/view/675137971401262392",
-   "https://store.steampowered.com/news/app/3393110/view/675138605143820973"
+   "https://store.steampowered.com/news/app/3393110/view/675138605143820973",
+   "https://store.steampowered.com/news/app/3393110/view/675139239859456247"
   ],
   "current": {
    "id": "https://store.steampowered.com/news/app/3393110/view/675139239859456247",
-   "title": "[Mitteilung] Wartungsarbeiten | 8. Dezember (PST) / 9. Dezember (CET)",
-   "end": "2026-12-09T08:00:00+00:00"
+   "title": "[Mitteilung] Wartungsarbeiten | 8. Dez. (PST) / 9. Dez. (CET) (Abgeschlossen)",
+   "end": "2026-12-08T12:28:27+00:00"
   }
  },
  "lol-status": {
-  "active": {}
+  "active": {
+   "13975": {
+    "kind": "incident",
+    "title": "Probleme mit dem Gameplay",
+    "update": "Uns ist ein Problem bekannt, das bei einigen Spielern das Gameplay beeinträchtigt. Wir arbeiten bereits an einer Lösung."
+   },
+   "13980": {
+    "kind": "incident",
+    "title": "Zahlungsprobleme",
+    "update": "Uns ist bekannt, dass es ein Problem mit Ideal via Smart2Pay gibt. Wir arbeiten bereits an einer Lösung."
+   }
+  }
  },
  "_repost": []
 }
