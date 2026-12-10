@@ -113,7 +113,8 @@
   "https://store.steampowered.com/news/app/3393110/view/675139239859456247",
   "https://store.steampowered.com/news/app/3393110/view/675139239859455575",
   "https://store.steampowered.com/news/app/3393110/view/670636273800577032",
-  "https://store.steampowered.com/news/app/3393110/view/675139239859457327"
+  "https://store.steampowered.com/news/app/3393110/view/675139239859457327",
+  "https://store.steampowered.com/news/app/3393110/view/675139239859455585"
  ],
  "lol-news": [
   "https://www.leagueoflegends.com/de-de/news/dev/tldw-s1-2026-theme-gameplay-more-dev-update",
@@ -427,18 +428,7 @@
   }
  },
  "lol-status": {
-  "active": {
-   "13975": {
-    "kind": "incident",
-    "title": "Probleme mit dem Gameplay",
-    "update": "Uns ist ein Problem bekannt, das bei einigen Spielern das Gameplay beeinträchtigt. Wir arbeiten bereits an einer Lösung."
-   },
-   "13980": {
-    "kind": "incident",
-    "title": "Zahlungsprobleme",
-    "update": "Uns ist bekannt, dass es ein Problem mit Ideal via Smart2Pay gibt. Wir arbeiten bereits an einer Lösung."
-   }
-  }
+  "active": {}
  },
  "_repost": []
 }
