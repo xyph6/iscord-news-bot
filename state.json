@@ -136,7 +136,8 @@
   "https://store.steampowered.com/news/app/3393110/view/692029006368735523",
   "https://store.steampowered.com/news/app/3393110/view/478108116433502235",
   "https://store.steampowered.com/news/app/3393110/view/478108116433502225",
-  "https://store.steampowered.com/news/app/3393110/view/478108116433502848"
+  "https://store.steampowered.com/news/app/3393110/view/478108116433502848",
+  "https://store.steampowered.com/news/app/3393110/view/478108116433504138"
  ],
  "lol-news": [
   "https://www.leagueoflegends.com/de-de/news/dev/tldw-s1-2026-theme-gameplay-more-dev-update",
@@ -449,9 +450,9 @@
    "https://store.steampowered.com/news/app/3393110/view/692029006368735523"
   ],
   "current": {
-   "id": "https://store.steampowered.com/news/app/3393110/view/692029006368735523",
-   "title": "[Mitteilung] Temporäre Wartung | 16. Dezember (PST) / 17. Dezember (CET)",
-   "end": "2026-12-17T08:00:00+00:00"
+   "id": "https://store.steampowered.com/news/app/3393110/view/478108116433504138",
+   "title": "[Mitteilung] Wartungsarbeiten | 22. Dezember (PST) / 23. Dezember (MEZ)",
+   "end": "2026-12-23T08:30:00+00:00"
   }
  },
  "lol-status": {
