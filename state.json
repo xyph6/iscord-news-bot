@@ -479,6 +479,11 @@
     "kind": "incident",
     "title": "Probleme mit dem Gameplay",
     "update": "Uns ist ein Problem bekannt, das bei einigen Spielern das Gameplay beeinträchtigt. Wir arbeiten bereits an einer Lösung."
+   },
+   "14147": {
+    "kind": "incident",
+    "title": "Der Xbox Game Pass ist nicht verfügbar",
+    "update": "Die Abonnenten könnten ihre Vorteile verlieren, während wir Nachforschungen zu einem Problem mit der Integration des Game Pass nachgehen."
    }
   }
  },
